@@ -1,7 +1,7 @@
 # Custom ROM Development For K90PM/F8U (myron)
 Maintainers: [@NullCode1337](https://github.com/NullCode1337)
 - LineageOS
-- EvolutionX OFFICIAL (WIP)
+- [EvolutionX OFFICIAL](https://evolution-x.org/device/myron)
 
 ## Working
 - ✅ Booting
