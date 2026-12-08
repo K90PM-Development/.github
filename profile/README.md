@@ -31,7 +31,7 @@ Maintainers: [@NullCode1337](https://github.com/NullCode1337)
 - ✅ Viper4Android
 
 ## Known Issues
-- ❌ eSIM switcher
+- Nothing
 
 ## Untested
 - More untested? let me know!
