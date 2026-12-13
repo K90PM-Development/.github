@@ -7,16 +7,17 @@ Maintainers: [@NullCode1337](https://github.com/NullCode1337)
 - ✅ Booting
 - ✅ Touch
 - ✅ HDR
+- ✅ Dolby Vision
 - ✅ Wifi + Hotspot
 - ✅ Calls
 - ✅ RIL (IMS)
 - ✅ eSIM
-- ✅ Battery (Fuelgauge)
+- ✅ Battery
 - ✅ Camera
 - ✅ Bluetooth
 - ✅ Audio
 - ✅ Bose 2.1 surround (misound)
-- ✅ Microphone (really quiet)
+- ✅ Microphone
 - ✅ Auto Brightness (needs calibration)
 - ✅ Sensors
 - ✅ IR Blaster
